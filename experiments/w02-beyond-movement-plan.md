@@ -37,3 +37,12 @@ The animal is already heading down and calls fast because it is diving. Movement
 ## Attacks planned before scoring
 
 Leave out each date; swap pitch for roll; replace the 0.5 s cut with the continuous span (already the primary); permute span within tag; check whether descent speed was already high before the first click in every long trip.
+
+## Amendment 1 · interim test on the released binary decisions (written before computing it)
+
+The S06 sensor files could not be downloaded yet. Before any continuous feature is computed, run an interim test that uses only `dive-events.csv`.
+
+- Movement model: `descending` (W02's binary rule, prior descent ≥ 0.9 m/s). Sound model: `descending` plus `fast`.
+- Same fit, score and decision as above: leave one date out, equal-date Brier, gain ≥ 0.01 on at least 5 of 7 dates, within-tag permutation of `fast` with p < 0.05 (9,999 permutations).
+- Also report the 2×2 table of `fast` × `away` inside each `descending` group.
+- Expected: only five excursions disagree, so this test can hardly show added value. A null here does not settle the continuous test, which stays primary and is run when the files arrive.
