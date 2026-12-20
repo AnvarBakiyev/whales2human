@@ -26,3 +26,15 @@ These deployments have no release flags. Coverage ends at the first 10-minute st
 **Strongest competing explanation.** Whales that are already diving also click fast.
 
 **What counts against.** A below 70%, or M + S no better than M.
+
+## Amendment 1 (before any result on the new tags)
+
+`dive.py` checks only the released 45 events. The selection rule exists only as prose, and a reimplementation of that prose matched only 23 of the 45. Two reasons:
+- The release rule above also cut surface rests. Sperm whales log motionless near the surface for long stretches.
+- Within an excursion, W02 often keeps a later call than the first one. It may be excluding calls that overlap another whale, but this is not documented.
+
+Changed rules, fixed now:
+- **Release.** Coverage ends at the last sample deeper than 10 m. After that, the tag never dives again.
+- **Selection, one rule for old and new tags.** Take the first tag-wearer call with at least five clicks, deeper than 10 m at the fifth click, with 20 min + 5 s of coverage and no copy attributed to another carrier. The next event comes from the next excursion, after a 50-sample visit at 10 m or shallower.
+- **Models.** M and M + S are fitted on the old 12 tags selected by this same rule, not on the released 45 events. Part 1 is scored on the new tags with the same frozen binary cuts.
+- Agreement with the released 45 events is reported. The result is a test of the W02 rules under this selection, not of the exact W02 sample.
