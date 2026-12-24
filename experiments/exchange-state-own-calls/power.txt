@@ -1,0 +1,6 @@
+push 0.00 m/s for one SD of ln duration: SHOWN in 0% of 60 worlds
+push 0.05 m/s for one SD of ln duration: SHOWN in 43% of 60 worlds
+push 0.10 m/s for one SD of ln duration: SHOWN in 78% of 60 worlds
+push 0.15 m/s for one SD of ln duration: SHOWN in 100% of 60 worlds
+push 0.20 m/s for one SD of ln duration: SHOWN in 100% of 60 worlds
+push 0.30 m/s for one SD of ln duration: SHOWN in 100% of 60 worlds
